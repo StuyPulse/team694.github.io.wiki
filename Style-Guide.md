@@ -31,4 +31,4 @@ Whenever modifying or adding site content, be mindful of these guidelines.
 - Where to find sponsor logos, by priority:
     1. Official downloads on sponsor website. (e.g. [Credit Suisse](https://www.credit-suisse.com/us/en/about-us/media/visuals/logos.html), [FIRST](http://www.usfirst.org/roboticsprograms/marketing-tools/brand))
     2. Email sponsor representative for logo.
-    3. Google Images. Avoid JPEGs and poor quality images. Find something large that you can shrink to size.
+    3. Google Images. Avoid JPEGs, images with artifacts, and otherwise poor quality images like the plague. Find something large that you can shrink to size.
