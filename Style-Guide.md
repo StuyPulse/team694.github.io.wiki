@@ -6,7 +6,7 @@ Whenever modifying or adding site content, be mindful of these guidelines.
 ## Images
 - All images must be optimized for web.
     - If you have Photoshop, use "Save for Web".
-    - Otherwise, use [ImageOptim](https://imageoptim.com/).
+    - Otherwise, use [ImageOptim](https://imageoptim.com/) (Mac only).
 - Images should not be higher resolution than they need to be.
 - If the image is a JPEG, aim for a quality of about 80.
 
