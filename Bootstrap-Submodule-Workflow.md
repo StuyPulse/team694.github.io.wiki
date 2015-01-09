@@ -12,6 +12,6 @@ The objective of this workflow is to commit both the updated submodule and the c
 1. `git commit`
 1. `git push`
 
-Example commit: https://github.com/prog694/prog694.github.com/commit/97ac37b9349ed855519403a11e7009cc99a8a1a4
+Example commit: https://github.com/Team694/team694.github.io/commit/97ac37b9349ed855519403a11e7009cc99a8a1a4
 
 Note how both the submodule and the compiled CSS file appear in the same commit.
