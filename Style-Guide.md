@@ -12,6 +12,7 @@ Whenever modifying or adding site content, be mindful of these guidelines.
 
 ## Carousel
 - The carousel must have a maximum of 5 items.
+- New carousel items should be inserted at the top, and old items evicted from the bottom.
 - Carousel images must be 960 x 480 JPEGs.
 - Carousel images go in `/img/carousel/`.
 
@@ -32,3 +33,7 @@ Whenever modifying or adding site content, be mindful of these guidelines.
     1. Official downloads on sponsor website. (e.g. [Credit Suisse](https://www.credit-suisse.com/us/en/about-us/media/visuals/logos.html), [FIRST](http://www.usfirst.org/roboticsprograms/marketing-tools/brand))
     2. Email sponsor representative for logo.
     3. Google Images. Avoid JPEGs, images with artifacts, and otherwise poor quality images like the plague. Find something large that you can shrink to size.
+
+## Team Leadership (EC) page
+- Headshot photos must be 150x150px JPEGs.
+- All EC members should have photos. It is okay for photos to be missing, but try to get them up as soon as possible.
