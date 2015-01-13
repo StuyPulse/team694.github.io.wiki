@@ -11,7 +11,7 @@ Whenever modifying or adding site content, be mindful of these guidelines.
 - If the image is a JPEG, aim for a quality of about 80.
 
 ## Carousel
-- The carousel must have a maximum of 5 items.
+- The carousel must exactly 5 items.
 - New carousel items should be inserted at the top, and old items evicted from the bottom.
 - Carousel images must be 960 x 480 JPEGs.
 - Carousel images go in `/img/carousel/`.
