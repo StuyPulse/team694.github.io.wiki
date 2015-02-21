@@ -8,7 +8,7 @@ The objective of this workflow is to commit both the updated submodule and the c
 1. `git commit`
 1. `git push`
 1. `cd ..` (back to the website repo)
-1. `git add <Modified Bootstrap CSS/JS Files> bootstrap`
+1. `git add bootstrap <Modified Bootstrap CSS/JS Files>`
 1. `git commit`
 1. `git push`
 
