@@ -22,7 +22,7 @@ Whenever modifying or adding site content, be mindful of these guidelines.
 - Images go in `/img/history/`.
 
 ## Blog Posts
-- To show a preview of a post on the front page and the blog index, add `<!-- more -->` where you want to end the preview and show a "Read more" link.
+- To show a preview of a post on the front page and the blog index, add `<!-- more -->` where you want to end the preview and show a "Read more" link. The spaces before and after `more` are required.
 - Avoid exclamation points in post titles.
 
 ## Sponsors
